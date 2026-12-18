@@ -1,5 +1,3 @@
-@'
-
 # Bookstore (Đề 03)
 
 Ứng dụng web PHP + MySQL hiển thị danh sách sách và quản lý người dùng.
@@ -28,4 +26,3 @@
 3. Trên GitHub vào **Settings -> Secrets and variables -> Actions -> Repository secrets**, tạo 3 biến: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`.
 4. Cấu hình `.github/workflows/deploy.yml` dùng `SamKirkland/FTP-Deploy-Action@v4.3.5` (trỏ `server-dir: /htdocs/de03/`).
 5. Push lên `main`, đợi tab **Actions** chuyển xanh rồi truy cập `http://<ten-mien>/de03/`.
-   '@ | Set-Content -Encoding UTF8 .\README.md
