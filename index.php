@@ -18,10 +18,11 @@ try {
 	<link href="css/style.css" rel="stylesheet" type="text/css" />
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 	<title>Trang chủ....</title>
-	<h1>CA 2</h1>
+
 </head>
 
 <body>
+	<h1>CA 2</h1>
 	<div id="container">
 		<?php
 		$sql = "select * from sach ";
