@@ -1,5 +1,5 @@
-/* CSS Document */
+﻿/* CSS Document */
 
-#container{width:90%; margin:0 auto}
-#container div.book{width:300px; margin:3px; background:#0FF; float:left; height:320px;}
-div.book img{width:250px; height:250px;}
+#container { width: 90%; margin: 0 auto; font-family: Arial, sans-serif; }
+#container div.book { width: 300px; margin: 8px; padding: 10px; background: #e0f7fa; border: 1px solid #b2ebf2; border-radius: 6px; float: left; height: 330px; text-align: center; }
+div.book img { width: 250px; height: 250px; object-fit: cover; margin-top: 6px; }
